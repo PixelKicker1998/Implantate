@@ -1,0 +1,551 @@
+[
+    {
+        "question": "Welche Bauteile gehören zum grundlegenden Aufbau eines Zahnimplantatsystems?",
+        "answers": [
+            { "text": "Retentionsschraube, Abutment und Implantat", "correct": true },
+            { "text": "Matrize, Teleskopkrone, Gipsmodell und Pelotte", "correct": false },
+            { "text": "Klammer, Bogenansatz, Pelotte und Wachsmodell", "correct": false },
+            { "text": "Doldersteg, Wachsmodell, Alginat und Druckknopf", "correct": false }
+        ]
+    },
+    {
+        "question": "Was bezeichnet der Begriff „Abutment“ bei einem Zahnimplantat?",
+        "answers": [
+            { "text": "Die künstliche Zahnwurzel im Knochen", "correct": false },
+            { "text": "Das Aufbauteil zwischen Implantat und Krone", "correct": true },
+            { "text": "Die Verbindungsschraube im Oberkiefer", "correct": false },
+            { "text": "Die herausnehmbare Prothesenbasis", "correct": false }
+        ]
+    },
+    {
+        "question": "Welche drei Hauptverfahren der Abformung werden unterschieden?",
+        "answers": [
+            { "text": "Manuelle, thermische und chemische Abformung", "correct": false },
+            { "text": "Offene, geschlossene und digitale Abformung", "correct": true },
+            { "text": "Direkte, indirekte und semi-direkte Abformung", "correct": false },
+            { "text": "Invasive, non-invasive und subkutane Abformung", "correct": false }
+        ]
+    },
+    {
+        "question": "Welche Bauteile werden für die analoge Abformung verwendet?",
+        "answers": [
+            { "text": "Matrize und Patrize", "correct": false },
+            { "text": "Doldersteg und Teleskop", "correct": false },
+            { "text": "Kugelknopf und Adapter", "correct": false },
+            { "text": "Abdruckpfosten und Schraube", "correct": true }
+        ]
+    },
+    {
+        "question": "In welche zwei Hauptkategorien wird die Implantatprothetik gegliedert?",
+        "answers": [
+            { "text": "Festsitzend und temporär", "correct": false },
+            { "text": "Festsitzend und herausnehmbar", "correct": true },
+            { "text": "Chirurgisch und konservierend", "correct": false },
+            { "text": "Metallisch und keramikfrei", "correct": false }
+        ]
+    },
+    {
+        "question": "Welche Versorgungsformen zählen zur festsitzenden Prothetik?",
+        "answers": [
+            { "text": "Kugelköpfe und Locator-Systeme", "correct": false },
+            { "text": "Stegprothesen und Teleskopprothesen", "correct": false },
+            { "text": "Einzelkronen, Brücken sowie All-on-4 / All-on-6", "correct": true },
+            { "text": "Totalprothesen ohne Verankerung", "correct": false }
+        ]
+    },
+    {
+        "question": "Aus welchem Material besteht das digital geplante und gefräste Brückengerüst in den gezeigten Beispielen?",
+        "answers": [
+            { "text": "Reingold", "correct": false },
+            { "text": "NEM (Nichtedelmetall)", "correct": true },
+            { "text": "Titan Grade 1", "correct": false },
+            { "text": "PMMA-Kunststoff", "correct": false }
+        ]
+    },
+    {
+        "question": "Welche Verankerungselemente werden für herausnehmbare Prothesen genannt?",
+        "answers": [
+            { "text": "Kugelköpfe, Locator, Stege und Teleskope", "correct": true },
+            { "text": "Inlays, Onlays, Veneers und Overlays", "correct": false },
+            { "text": "Matrizen, Patrizen, Brücken und Kronen", "correct": false },
+            { "text": "Retentionsschrauben, Alginat und NEM-Kronen", "correct": false }
+        ]
+    },
+    {
+        "question": "Wie sind Patrize und Matrize beim Kugelkopfsystem (z. B. Dalbo®-Plus) angeordnet?",
+        "answers": [
+            { "text": "Patrize und Matrize in der Prothese", "correct": false },
+            { "text": "Patrize in der Prothese, Matrize auf dem Implantat", "correct": false },
+            { "text": "Patrize auf dem Implantat, Matrize in der Prothese", "correct": true },
+            { "text": "Beide Elemente auf dem Implantat", "correct": false }
+        ]
+    },
+    {
+        "question": "Wo befindet sich die Matrize beim Locator®-System?",
+        "answers": [
+            { "text": "In der Prothese", "correct": true },
+            { "text": "Es gibt keine Matrize", "correct": false },
+            { "text": "Auf der Retentionsschraube", "correct": false },
+            { "text": "Auf dem Implantat", "correct": false }
+        ]
+    },
+    {
+        "question": "Welche Arten von Stegen werden unterschieden?",
+        "answers": [
+            { "text": "Konfektioniert, gegossen und gefräst", "correct": true },
+            { "text": "Natursteg, Kunststeg und Hybridsteg", "correct": false },
+            { "text": "Glatter Steg und rauer Steg", "correct": false },
+            { "text": "Einzelsegment und Doppelsteg", "correct": false }
+        ]
+    },
+    {
+        "question": "Wie heißen die funktionellen Verbindungselemente beim Steggeschiebe/-gelenk?",
+        "answers": [
+            { "text": "Krone und Abutment", "correct": false },
+            { "text": "Patrize und Matrize", "correct": true },
+            { "text": "Schraube und Implantat", "correct": false },
+            { "text": "Inlay und Onlay", "correct": false }
+        ]
+    },
+    {
+        "question": "Wie viele Implantate werden für eine Teleskopversorgung mindestens angegeben?",
+        "answers": [
+            { "text": "Mindestens 1 Implantat", "correct": false },
+            { "text": "Mindestens 2 Implantate", "correct": false },
+            { "text": "Mindestens 4 Implantate", "correct": true },
+            { "text": "Mindestens 8 Implantate", "correct": false }
+        ]
+    },
+    {
+        "question": "Welches Werkzeug wird für die Handhabung von Locator-Komponenten benutzt?",
+        "answers": [
+            { "text": "Universaltool", "correct": true },
+            { "text": "Drehmomentschlüssel", "correct": false },
+            { "text": "Ultraschallschraube", "correct": false },
+            { "text": "Abdrucklöffel", "correct": false }
+        ]
+    },
+    {
+        "question": "Welche Komponenten gehören zum Aufbau einer implantatgetragenen Einzelkrone?",
+        "answers": [
+            { "text": "Implantat", "correct": true },
+            { "text": "Abutment", "correct": true },
+            { "text": "Retentionsschraube", "correct": true },
+            { "text": "Krone", "correct": true }
+        ]
+    },
+    {
+        "question": "Welche Aussagen über das Abutment sind richtig?",
+        "answers": [
+            { "text": "Es dient als Verbindung zwischen Implantat und prothetischer Versorgung.", "correct": true },
+            { "text": "Es wird grundsätzlich direkt im Kieferknochen verankert..", "correct": false },
+            { "text": "Es ist mit dem Implantatkörper gleichzusetzen.", "correct": false },
+            { "text": "Es kann eine Krone tragen.", "correct": true }
+        ]
+    },
+    {
+        "question": "Welche Funktionen kann eine Retentionsschraube übernehmen?",
+        "answers": [
+            { "text": "Mechanische Sicherung der Implantat-Abutment-Verbindung", "correct": true },
+            { "text": "Unmittelbare Osseointegration mit dem Knochen", "correct": false },
+            { "text": "Befestigung eines Abutments am Implantat", "correct": true },
+            { "text": "Ermöglichung einer lösbaren Schraubverbindung", "correct": true }
+        ]
+    },
+    {
+        "question": "Welche Aussagen zum Implantatkörper sind zutreffend?",
+        "answers": [
+            { "text": "Er wird im Knochen verankert.", "correct": true },
+            { "text": "Er ist grundsätzlich Bestandteil der herausnehmbaren Prothese.", "correct": false },
+            { "text": "Er kann ein Abutment aufnehmen.", "correct": true },
+            { "text": "Er dient als künstlicher Zahnwurzelersatz.", "correct": true }
+        ]
+    },
+    {
+        "question": "Welche Aussagen zur implantatgetragenen Krone treffen zu?",
+        "answers": [
+            { "text": "Sie muss grundsätzlich direkt mit dem Implantatkörper verklebt werden.", "correct": false },
+            { "text": "Sie ersetzt die klinische Zahnkrone.", "correct": true },
+            { "text": "Sie kann auf einem Abutment befestigt werden.", "correct": true },
+            { "text": "Sie zählt zur festsitzenden Implantatprothetik.", "correct": true }
+        ]
+    },
+    {
+        "question": "Welche Bauteile befinden sich bei einer klassischen implantatgetragenen Einzelkrone oberhalb des Implantatkörpers?",
+        "answers": [
+            { "text": "Abutment", "correct": true },
+            { "text": "Retentionsschraube", "correct": true },
+            { "text": "Steggelenk", "correct": false },
+            { "text": "Prothetische Krone", "correct": true }
+        ]
+    },
+    {
+        "question": "Welche Aussagen zur Implantat-Abutment-Verbindung sind korrekt?",
+        "answers": [
+            { "text": "Sie stellt eine mechanische Verbindung dar.", "correct": true },
+            { "text": "Sie kann mithilfe einer Matrize gesichert werden.", "correct": false },
+            { "text": "Sie ersetzt die Osseointegration des Implantats.", "correct": false },
+            { "text": "Sie ermöglicht die Befestigung prothetischer Aufbauten.", "correct": true }
+        ]
+    },
+    {
+        "question": "Welche der folgenden Komponenten sind primär prothetische Aufbauteile beziehungsweise Suprakonstruktionen?",
+        "answers": [
+            { "text": "Abutment", "correct": true },
+            { "text": "Krone", "correct": true },
+            { "text": "Implantatbrücke", "correct": true },
+            { "text": "Alveolarknochen", "correct": false }
+        ]
+    },
+    {
+        "question": "Welche Abformverfahren werden in der Vorlesung vorgestellt?",
+        "answers": [
+            { "text": "Geschlossene Abformung", "correct": true },
+            { "text": "Digitale Abformung", "correct": true },
+            { "text": "Mukodynamischen Abformung", "correct": false },
+            { "text": "Bewegliche Abformung", "correct": false }
+        ]
+    },
+    {
+        "question": "Welche Komponenten können bei einer offenen Implantatabformung verwendet werden?",
+        "answers": [
+            { "text": "Abdruckpfosten", "correct": true },
+            { "text": "Locator-Retentionseinsatz", "correct": false },
+            { "text": "Übertragungskappe", "correct": false },
+            { "text": "Schraube", "correct": true }
+        ]
+    },
+    {
+        "question": "Welche Aussagen zur offenen Implantatabformung sind richtig?",
+        "answers": [
+            { "text": "Der Abdruckpfosten wird nicht mit dem Implantat verschraubt.", "correct": false },
+            { "text": "Die Schraube kann durch eine Öffnung im Abformlöffel gelöst werden.", "correct": true },
+            { "text": "Der Abdruckpfosten verbleibt nach Entnahme der Abformung grundsätzlich im Mund.", "correct": false },
+            { "text": "Der Abdruckpfosten wird zusammen mit der Abformung entnommen.", "correct": true }
+        ]
+    },
+    {
+        "question": "Welche Aussagen zur geschlossenen Implantatabformung treffen zu?",
+        "answers": [
+            { "text": "Sie erfordert grundsätzlich einen individuell perforierten Abformlöffel.", "correct": false },
+            { "text": "Sie kann mit einer Übertragungskappe durchgeführt werden.", "correct": true },
+            { "text": "Der Abdruckpfosten verbleibt bei der Entnahme der Abformung zunächst am Implantat.", "correct": true },
+            { "text": "Die Implantatposition wird mithilfe von Abformkomponenten übertragen.", "correct": true }
+        ]
+    },
+    {
+        "question": "Welche Komponenten können bei der geschlossenen Implantatabformung eingesetzt werden?",
+        "answers": [
+            { "text": "Patrizen", "correct": false },
+            { "text": "Übertragungskappe", "correct": true },
+            { "text": "Matrizen", "correct": false },
+            { "text": "Teleskopkronen", "correct": false }
+        ]
+    },
+    {
+        "question": "Welche Aussagen zur digitalen Implantatabformung sind korrekt?",
+        "answers": [
+            { "text": "Sie kann mithilfe eines Scanbodys erfolgen.", "correct": true },
+            { "text": "Sie erfasst die Implantatposition über eine digitale Zuordnung.", "correct": true },
+            { "text": "Sie benötigt grundsätzlich einen konventionellen Abdruckpfosten mit Abformmasse.", "correct": false },
+            { "text": "Sie kann in einen digitalen prothetischen Workflow integriert werden.", "correct": true }
+        ]
+    },
+    {
+        "question": "Welche Aussagen zum Scanbody treffen zu?",
+        "answers": [
+            { "text": "Er ersetzt dauerhaft das definitive Abutment.", "correct": false },
+            { "text": "Er wird für die digitale Erfassung der Implantatposition verwendet.", "correct": true },
+            { "text": "Seine Geometrie ermöglicht eine Zuordnung zur Implantatposition.", "correct": true },
+            { "text": "Er wird erst nach dem Intraoralscan eingesetzt.", "correct": false }
+        ]
+    },
+    {
+        "question": "Welche Aussagen zum Vergleich der Abformverfahren sind richtig?",
+        "answers": [
+            { "text": "Bei der offenen Abformung verbleibt der Abdruckpfosten in der Abformung.", "correct": true },
+            { "text": "Bei der geschlossenen Abformung wird eine Übertragungskappe eingesetzt.", "correct": true },
+            { "text": "Bei der digitalen Abformung wird die Implantatposition mithilfe eines Scanbodys erfasst.", "correct": true },
+            { "text": "Alle drei Verfahren benötigen zwingend eine konventionelle Abformmasse.", "correct": false }
+        ]
+    },
+    {
+        "question": "Welche Versorgungen gehören zur festsitzenden Implantatprothetik?",
+        "answers": [
+            { "text": "Implantatgetragene Einzelkrone", "correct": true },
+            { "text": "Locator-Prothese", "correct": false },
+            { "text": "Implantatgetragene Brücke", "correct": true },
+            { "text": "All-on-4-Versorgung mit festsitzender Suprakonstruktion", "correct": true }
+        ]
+    },
+    {
+        "question": "Welche Aussagen zu implantatgetragenen Einzelkronen sind richtig?",
+        "answers": [
+            { "text": "Sie können auf einem Gingivaformer befestigt werden.", "correct": false },
+            { "text": "Sie ersetzen einen einzelnen Zahn.", "correct": true },
+            { "text": "Sie benötigen grundsätzlich mindestens zwei Implantate.", "correct": false },
+            { "text": "Sie zählen zu den festsitzenden Versorgungen.", "correct": true }
+        ]
+    },
+    {
+        "question": "Welche Aussagen zu implantatgetragenen Brücken treffen zu?",
+        "answers": [
+            { "text": "Sie können auf mehreren Implantaten abgestützt werden.", "correct": true },
+            { "text": "Sie sind grundsätzlich herausnehmbar.", "correct": false },
+            { "text": "Sie können ein Brückengerüst aus Nichtedelmetall enthalten.", "correct": true },
+            { "text": "Sie können mehrere fehlende Zähne ersetzen.", "correct": true }
+        ]
+    },
+    {
+        "question": "Welche Aussagen zu NEM-Brückengerüsten sind richtig?",
+        "answers": [
+            { "text": "NEM steht für Nicht-Edel-Material.", "correct": false },
+            { "text": "Sie können Bestandteil implantatgetragener Brücken sein.", "correct": true },
+            { "text": "Sie können keramisch verblendet werden.", "correct": true },
+            { "text": "Sie müssen grundsätzlich unverblendet eingegliedert werden.", "correct": false }
+        ]
+    },
+    {
+        "question": "Welche Aussagen zur All-on-4-Versorgung sind korrekt?",
+        "answers": [
+            { "text": "Sie basiert auf zwei Implantaten.", "correct": false },
+            { "text": "Sie kann zur Versorgung eines zahnlosen Kiefers eingesetzt werden.", "correct": true },
+            { "text": "Sie ist grundsätzlich eine Einzelzahnversorgung.", "correct": false },
+            { "text": "Sie kann eine festsitzende vollständige Zahnreihe tragen.", "correct": true }
+        ]
+    },
+    {
+        "question": "Welche Aussagen zur All-on-6-Versorgung treffen zu?",
+        "answers": [
+            { "text": "Sie basiert auf sechs Implantaten.", "correct": true },
+            { "text": "Sie kann nicht zur Versorgung eines zahnlosen Kiefers dienen.", "correct": false },
+            { "text": "Sie kann als festsitzende Versorgung ausgeführt werden.", "correct": true },
+            { "text": "Sie benötigt grundsätzlich keine prothetische Planung.", "correct": false }
+        ]
+    },
+    {
+        "question": "Welche Aussagen zur digitalen Planung implantatgetragener Gesamtversorgungen sind richtig?",
+        "answers": [
+            { "text": "Sie kann zur Planung der späteren prothetischen Versorgung eingesetzt werden.", "correct": true },
+            { "text": "Sie kann die Gestaltung einer Suprakonstruktion unterstützen.", "correct": true },
+            { "text": "Sie macht eine klinische Überprüfung grundsätzlich überflüssig.", "correct": false },
+            { "text": "Sie kann Bestandteil eines CAD/CAM-Workflows sein.", "correct": true }
+        ]
+    },
+    {
+        "question": "Welche Aussagen zur festsitzenden Implantatprothetik treffen zu?",
+        "answers": [
+            { "text": "Jede implantatgetragene Versorgung ist automatisch festsitzend.", "correct": false },
+            { "text": "Einzelkronen zählen nicht dazu.", "correct": false },
+            { "text": "Implantatbrücken zählen dazu.", "correct": true },
+            { "text": "All-on-4- und All-on-6-Versorgungen können dazu zählen.", "correct": true }
+        ]
+    },
+    {
+        "question": "Welche Systeme werden als Verankerungsmöglichkeiten herausnehmbarer Implantatprothesen vorgestellt?",
+        "answers": [
+            { "text": "Kugelkopfanker", "correct": true },
+            { "text": "Locator", "correct": true },
+            { "text": "Stege", "correct": true },
+            { "text": "Teleskope", "correct": true }
+        ]
+    },
+    {
+        "question": "Welche Aussagen zu Kugelkopfankern sind richtig?",
+        "answers": [
+            { "text": "Sie können zur Verankerung herausnehmbarer Prothesen eingesetzt werden.", "correct": true },
+            { "text": "Sie besitzen ein kugelförmiges Retentionselement.", "correct": true },
+            { "text": "Sie können nur auf Implantaten befestigt werden.", "correct": false },
+            { "text": "Sie dienen ausschließlich der Befestigung von Einzelkronen.", "correct": false }
+        ]
+    },
+    {
+        "question": "Welches System wird als Beispiel für einen Kugelkopfanker genannt?",
+        "answers": [
+            { "text": "Doldersteg", "correct": false },
+            { "text": "Locator", "correct": false },
+            { "text": "Dalbo-Plus", "correct": true },
+            { "text": "Teleskopkrone", "correct": false }
+        ]
+    },
+    {
+        "question": "Welche Aussagen zum Dalbo-Plus-System treffen zu?",
+        "answers": [
+            { "text": "Es handelt sich um ein Verankerungssystem für herausnehmbare Prothesen.", "correct": true },
+            { "text": "Es verwendet ein kugelförmiges Retentionselement.", "correct": true },
+            { "text": "Es wird ausschließlich für festsitzende Brücken verwendet.", "correct": false },
+            { "text": "Es besitzt keine Retentionskomponenten.", "correct": false }
+        ]
+    },
+    {
+        "question": "Welche Aussagen zur Funktion eines Kugelkopfankers sind korrekt?",
+        "answers": [
+            { "text": "Die Prothese wird durch mechanisches Zusammenwirken der Retentionselemente gehalten.", "correct": true },
+            { "text": "Die Prothese kann vom Patienten nicht herausgenommen werden.", "correct": false },
+            { "text": "Das System kann implantatgetragen eingesetzt werden.", "correct": true },
+            { "text": "Das System verhindert grundsätzlich jede Bewegung der Prothese.", "correct": false }
+        ]
+    },
+    {
+        "question": "Welche Aussagen zum Locator-System sind richtig?",
+        "answers": [
+            { "text": "Es dient der Verankerung herausnehmbarer Prothesen.", "correct": true },
+            { "text": "Es ist ausschließlich für festsitzende Kronen vorgesehen.", "correct": false },
+            { "text": "Es besitzt eine implantatseitige Komponente.", "correct": true },
+            { "text": "Es besitzt eine prothesenseitige Retentionskomponente.", "correct": true }
+        ]
+    },
+    {
+        "question": "Welche Aussagen zum Locator-Universaltool sind richtig?",
+        "answers": [
+            { "text": "Es gehört zum Instrumentarium des Locator-Systems.", "correct": true },
+            { "text": "Es kann für Arbeiten an Retentionskomponenten verwendet werden.", "correct": true },
+            { "text": "Es ersetzt den Implantatkörper.", "correct": false },
+            { "text": "Es dient ausschließlich zur Herstellung von NEM-Brückengerüsten.", "correct": false }
+        ]
+    },
+    {
+        "question": "Welche Gemeinsamkeiten besitzen Kugelkopfanker und Locator-Systeme?",
+        "answers": [
+            { "text": "Beide können zur Verankerung herausnehmbarer Implantatprothesen verwendet werden.", "correct": true },
+            { "text": "Beide besitzen zusammenwirkende implantat- und prothesenseitige Komponenten.", "correct": true },
+            { "text": "Beide ermöglichen eine mechanische Retention der Prothese.", "correct": true },
+            { "text": "Beide sind ausschließlich für festsitzende Versorgungen geeignet.", "correct": false }
+        ]
+    },
+    {
+        "question": "Welche Aussagen zur Retention herausnehmbarer Implantatprothesen sind richtig?",
+        "answers": [
+            { "text": "Retentionselemente können in die Prothese integriert sein.", "correct": true },
+            { "text": "Implantatseitige Komponenten tragen nicht zur Verankerung beit.", "correct": false },
+            { "text": "Retention und Abstützung sind grundsätzlich identische Begriffe.", "correct": false },
+            { "text": "Die Prothese kann trotz mechanischer Retention herausgenommen werden.", "correct": true }
+        ]
+    },
+    {
+        "question": "Welche Aussagen zu implantatgetragenen Stegen sind richtig?",
+        "answers": [
+            { "text": "Sie müssen mindestens vier Implantate miteinander verbinden.", "correct": false },
+            { "text": "Sie können zur Verankerung herausnehmbarer Prothesen dienen.", "correct": true },
+            { "text": "Sie werden ausschließlich zur Befestigung von Einzelkronen verwendet.", "correct": false },
+            { "text": "Sie können individuell gefertigt werden.", "correct": true }
+        ]
+    },
+    {
+        "question": "Welcher Steg wird als Beispiel für einen konfektionierten Steg genannt?",
+        "answers": [
+            { "text": "Doldersteg", "correct": true },
+            { "text": "Locator", "correct": false },
+            { "text": "Dalbo-Plus", "correct": false },
+            { "text": "Teleskop", "correct": false }
+        ]
+    },
+    {
+        "question": "Welche Stegtypen werden in der Vorlesung unterschieden?",
+        "answers": [
+            { "text": "Steggelenk", "correct": true },
+            { "text": "Steggeschiebe", "correct": true },
+            { "text": "Kugelkopfanker", "correct": false },
+            { "text": "Locator", "correct": false }
+        ]
+    },
+    {
+        "question": "Welche Aussagen zum Steggelenk sind richtig?",
+        "answers": [
+            { "text": "Es kann eine gelenkartige Bewegung der Prothese zulassen.", "correct": true },
+            { "text": "Es ist grundsätzlich mit einem Locator identisch.", "correct": false },
+            { "text": "Es gehört zu den Stegverankerungen.", "correct": true },
+            { "text": "Es kann zur Retention einer herausnehmbaren Prothese beitragen.", "correct": true }
+        ]
+    },
+    {
+        "question": "Welche Aussagen zum Steggeschiebe treffen zu?",
+        "answers": [
+            { "text": "Es gehört zu den Stegverankerungen.", "correct": true },
+            { "text": "Es kann zur mechanischen Retention einer Prothese dienen.", "correct": true },
+            { "text": "Es kann als konfektioniertes System ausgeführt sein.", "correct": true },
+            { "text": "Es ist mit einem Kugelkopfanker gleichzusetzen.", "correct": false }
+        ]
+    },
+    {
+        "question": "Welche Aussagen zu gefrästen Stegen sind korrekt?",
+        "answers": [
+            { "text": "Sie müssen grundsätzlich aus Kunststoff bestehen.", "correct": false },
+            { "text": "Sie können individuell hergestellt werden.", "correct": true },
+            { "text": "Sie können Bestandteil einer implantatgetragenen herausnehmbaren Versorgung sein.", "correct": true },
+            { "text": "Sie können mit einer korrespondierenden Komponente in der Prothese zusammenwirken.", "correct": true }
+        ]
+    },
+    {
+        "question": "Welche Aussagen zum Aufbau einer Stegprothese treffen zu?",
+        "answers": [
+            { "text": "Ein Steg kann auf Implantaten befestigt sein.", "correct": true },
+            { "text": "Die Prothese kann ein korrespondierendes Retentionselement enthalten.", "correct": true },
+            { "text": "Der Steg muss grundsätzlich vollständig aus der Prothese herausragen.", "correct": false },
+            { "text": "Steg und prothesenseitiges Retentionselement können gemeinsam die Verankerung ermöglichen.", "correct": true }
+        ]
+    },
+    {
+        "question": "Welche Aussagen zu implantatgetragenen Teleskopprothesen sind richtig?",
+        "answers": [
+            { "text": "Sie können über Teleskope auf Implantaten verankert werden.", "correct": true },
+            { "text": "Sie sind grundsätzlich mit einer festsitzenden Einzelkrone identisch.", "correct": false },
+            { "text": "Sie können nicht mehr als zwei Implantate zur Verankerung nutzen.", "correct": false },
+            { "text": "Sie zählen zur herausnehmbaren Implantatprothetik.", "correct": true }
+        ]
+    },
+    {
+        "question": "Welche Komponenten werden im Zusammenhang mit Teleskopen gezeigt?",
+        "answers": [
+            { "text": "Implantat", "correct": true },
+            { "text": "Retentionsschraube", "correct": true },
+            { "text": "Gefrästes Teleskop", "correct": true },
+            { "text": "Teleskopprothese", "correct": true }
+        ]
+    },
+    {
+        "question": "Welche Mindestanzahl an Implantaten wird für Teleskopprothesen angegeben?",
+        "answers": [
+            { "text": "Mindestens ein Implantat", "correct": false },
+            { "text": "Mindestens zwei Implantate", "correct": false },
+            { "text": "Mindestens drei Implantate", "correct": false },
+            { "text": "Mindestens vier Implantate", "correct": true }
+        ]
+    },
+    {
+        "question": "Welche Aussagen zur Funktion implantatgetragener Teleskope treffen zu?",
+        "answers": [
+            { "text": "Sie können zur Verankerung einer herausnehmbaren Prothese dienen.", "correct": true },
+            { "text": "Sie besitzen zusammenwirkende Primär- und Sekundärstrukturen.", "correct": true },
+            { "text": "Sie werden grundsätzlich ausschließlich auf natürlichen Zähnen befestigt.", "correct": false },
+            { "text": "Sie können nicht durch Fräsen hergestellt werden.", "correct": false }
+        ]
+    },
+    {
+        "question": "Welche Aussagen zum gefrästen Teleskop sind richtig?",
+        "answers": [
+            { "text": "Es kann als implantatgetragene Primärstruktur dienen.", "correct": true },
+            { "text": "Es kann mit einer korrespondierenden Sekundärstruktur zusammenwirken.", "correct": true },
+            { "text": "Es ist grundsätzlich mit einem Locator-Retentionseinsatz identisch.", "correct": false },
+            { "text": "Es kann Bestandteil einer herausnehmbaren prothetischen Versorgung sein.", "correct": true }
+        ]
+    },
+    {
+        "question": "Welche der folgenden Versorgungsformen gehören zur herausnehmbaren Implantatprothetik?",
+        "answers": [
+            { "text": "Kugelkopfverankerte Prothese", "correct": true },
+            { "text": "Locator-verankerte Prothese", "correct": true },
+            { "text": "Stegverankerte Prothese", "correct": true },
+            { "text": "Teleskopverankerte Prothese", "correct": true }
+        ]
+    },
+    {
+        "question": "Welche Aussagen zur Einteilung implantatprothetischer Versorgungen sind richtig?",
+        "answers": [
+            { "text": "Einzelkronen und Brücken gehören zur festsitzenden Implantatprothetik.", "correct": true },
+            { "text": "All-on-4-/All-on-6-Versorgungen können festsitzend ausgeführt werden.", "correct": true },
+            { "text": "Kugelköpfe, Locator, Stege und Teleskope können zur Verankerung herausnehmbarer Prothesen dienen.", "correct": true },
+            { "text": "Herausnehmbare Implantatprothesen benötigen grundsätzlich keine implantatseitigen Verankerungselemente.", "correct": false }
+        ]
+    }
+]
