@@ -1,6 +1,6 @@
 [
     {
-        "question": "Welche Bauteile gehören zum grundlegenden Aufbau eines Zahnimplantatsystems?",
+        "question": "Welche Teile gehören zum grundlegenden Aufbau eines Implantatsystems?",
         "answers": [
             { "text": "Retentionsschraube, Abutment und Implantat", "correct": true },
             { "text": "Matrize, Teleskopkrone, Gipsmodell und Pelotte", "correct": false },
@@ -9,7 +9,7 @@
         ]
     },
     {
-        "question": "Was bezeichnet der Begriff „Abutment“ bei einem Zahnimplantat?",
+        "question": "Was bezeichnet der Begriff „Abutment“ bei einem Implantat?",
         "answers": [
             { "text": "Die künstliche Zahnwurzel im Knochen", "correct": false },
             { "text": "Das Aufbauteil zwischen Implantat und Krone", "correct": true },
@@ -54,16 +54,7 @@
         ]
     },
     {
-        "question": "Aus welchem Material besteht das digital geplante und gefräste Brückengerüst in den gezeigten Beispielen?",
-        "answers": [
-            { "text": "Reingold", "correct": false },
-            { "text": "NEM (Nichtedelmetall)", "correct": true },
-            { "text": "Titan Grade 1", "correct": false },
-            { "text": "PMMA-Kunststoff", "correct": false }
-        ]
-    },
-    {
-        "question": "Welche Verankerungselemente werden für herausnehmbare Prothesen genannt?",
+        "question": "Welche Verankerungselemente kennen sie für herausnehmbare Prothesen?",
         "answers": [
             { "text": "Kugelköpfe, Locator, Stege und Teleskope", "correct": true },
             { "text": "Inlays, Onlays, Veneers und Overlays", "correct": false },
@@ -72,7 +63,7 @@
         ]
     },
     {
-        "question": "Wie sind Patrize und Matrize beim Kugelkopfsystem (z. B. Dalbo®-Plus) angeordnet?",
+        "question": "Wie sind Patrize und Matrize bei einem Kugelkopfsystem angeordnet?",
         "answers": [
             { "text": "Patrize und Matrize in der Prothese", "correct": false },
             { "text": "Patrize in der Prothese, Matrize auf dem Implantat", "correct": false },
@@ -99,7 +90,7 @@
         ]
     },
     {
-        "question": "Wie heißen die funktionellen Verbindungselemente beim Steggeschiebe/-gelenk?",
+        "question": "Wie heißen die funktionellen Verbindungselemente beim Steggeschiebe?",
         "answers": [
             { "text": "Krone und Abutment", "correct": false },
             { "text": "Patrize und Matrize", "correct": true },
@@ -108,7 +99,7 @@
         ]
     },
     {
-        "question": "Wie viele Implantate werden für eine Teleskopversorgung mindestens angegeben?",
+        "question": "Wie viele Implantate werden für eine Teleskopversorgung benötigt?",
         "answers": [
             { "text": "Mindestens 1 Implantat", "correct": false },
             { "text": "Mindestens 2 Implantate", "correct": false },
@@ -117,7 +108,7 @@
         ]
     },
     {
-        "question": "Welches Werkzeug wird für die Handhabung von Locator-Komponenten benutzt?",
+        "question": "Welches Werkzeug wird Locator-Komponenten benutzt?",
         "answers": [
             { "text": "Universaltool", "correct": true },
             { "text": "Drehmomentschlüssel", "correct": false },
@@ -126,7 +117,7 @@
         ]
     },
     {
-        "question": "Welche Komponenten gehören zum Aufbau einer implantatgetragenen Einzelkrone?",
+        "question": "Welche Komponenten gehören zum Aufbau einer implantatgetragenen Einzelzahnkrone?",
         "answers": [
             { "text": "Implantat", "correct": true },
             { "text": "Abutment", "correct": true },
@@ -342,7 +333,7 @@
         ]
     },
     {
-        "question": "Welche Systeme werden als Verankerungsmöglichkeiten herausnehmbarer Implantatprothesen vorgestellt?",
+        "question": "Was sind Verankerungsmöglichkeiten herausnehmbarer Implantatprothesen?",
         "answers": [
             { "text": "Kugelkopfanker", "correct": true },
             { "text": "Locator", "correct": true },
@@ -432,7 +423,7 @@
         ]
     },
     {
-        "question": "Welcher Steg wird als Beispiel für einen konfektionierten Steg genannt?",
+        "question": "Welcher Steg ist ein Beispiel für einen konfektionierten Steg?",
         "answers": [
             { "text": "Doldersteg", "correct": true },
             { "text": "Locator", "correct": false },
@@ -495,21 +486,12 @@
         ]
     },
     {
-        "question": "Welche Komponenten werden im Zusammenhang mit Teleskopen gezeigt?",
+        "question": "Welche Komponenten werden im Zusammenhang mit Teleskopen gennant?",
         "answers": [
             { "text": "Implantat", "correct": true },
             { "text": "Retentionsschraube", "correct": true },
             { "text": "Gefrästes Teleskop", "correct": true },
             { "text": "Teleskopprothese", "correct": true }
-        ]
-    },
-    {
-        "question": "Welche Mindestanzahl an Implantaten wird für Teleskopprothesen angegeben?",
-        "answers": [
-            { "text": "Mindestens ein Implantat", "correct": false },
-            { "text": "Mindestens zwei Implantate", "correct": false },
-            { "text": "Mindestens drei Implantate", "correct": false },
-            { "text": "Mindestens vier Implantate", "correct": true }
         ]
     },
     {
@@ -522,7 +504,7 @@
         ]
     },
     {
-        "question": "Welche Aussagen zum gefrästen Teleskop sind richtig?",
+        "question": "Welche Aussagen zu gefrästen Teleskopen sind richtig?",
         "answers": [
             { "text": "Es kann als implantatgetragene Primärstruktur dienen.", "correct": true },
             { "text": "Es kann mit einer korrespondierenden Sekundärstruktur zusammenwirken.", "correct": true },
